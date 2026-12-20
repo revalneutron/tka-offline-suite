@@ -1,0 +1,565 @@
+{
+  "package_id": "MTK-TKA-01",
+  "mapel": "Matematika",
+  "paket": "Paket 01 - Simulasi TKA",
+  "jenjang": "SMA/SMK",
+  "versi": "1.0.0",
+  "durasi_menit": 75,
+  "deskripsi": "Paket simulasi Tes Kemampuan Akademik (TKA) Matematika mencakup 6 indikator utama dengan tingkat kesulitan berjenjang (L1–L3).",
+  "kisi_kisi": [
+    {
+      "id": "IND-01",
+      "topik": "Bilangan & Eksponen",
+      "indikator": "Menerapkan sifat eksponen, bentuk akar, dan logaritma untuk menyederhanakan ekspresi dan menyelesaikan persamaan.",
+      "level": "L1–L2",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-02",
+      "topik": "Aljabar & Persamaan",
+      "indikator": "Menyelesaikan persamaan kuadrat, sistem persamaan linear dua variabel (SPLDV), serta pertidaksamaan linear.",
+      "level": "L1–L3",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-03",
+      "topik": "Fungsi & Barisan",
+      "indikator": "Menentukan fungsi komposisi, invers fungsi, suku ke-n, dan jumlah deret aritmetika maupun geometri tak hingga.",
+      "level": "L2–L3",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-04",
+      "topik": "Geometri & Trigonometri",
+      "indikator": "Menggunakan teorema Pythagoras, perbandingan trigonometri, jarak titik, dan transformasi geometri pada bidang.",
+      "level": "L1–L2",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-05",
+      "topik": "Kalkulus Dasar",
+      "indikator": "Menghitung limit fungsi aljabar, turunan pertama, nilai optimum, serta integral tentu fungsi polinomial.",
+      "level": "L2–L3",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-06",
+      "topik": "Statistika & Peluang",
+      "indikator": "Menganalisis ukuran pemusatan data, kaidah pencacahan, dan peluang kejadian sederhana maupun majemuk.",
+      "level": "L1–L3",
+      "jumlah_soal": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "nomor": 1,
+      "indikator_id": "IND-01",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Nilai dari (2³ × 2⁵) ÷ 2⁴ adalah …",
+      "opsi": {
+        "A": "4",
+        "B": "8",
+        "C": "16",
+        "D": "32",
+        "E": "64"
+      },
+      "kunci": "C",
+      "pembahasan": "Gunakan sifat eksponen aᵐ × aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ. Maka (2³ × 2⁵) ÷ 2⁴ = 2^(3+5−4) = 2⁴ = 16."
+    },
+    {
+      "id": "Q02",
+      "nomor": 2,
+      "indikator_id": "IND-01",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Jika 3^(2x − 1) = 81, maka nilai x yang memenuhi adalah …",
+      "opsi": {
+        "A": "1",
+        "B": "1,5",
+        "C": "2",
+        "D": "2,5",
+        "E": "3"
+      },
+      "kunci": "D",
+      "pembahasan": "Ubah ruas kanan ke basis 3: 81 = 3⁴. Diperoleh 3^(2x − 1) = 3⁴, sehingga 2x − 1 = 4 ⇒ 2x = 5 ⇒ x = 2,5."
+    },
+    {
+      "id": "Q03",
+      "nomor": 3,
+      "indikator_id": "IND-01",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Bentuk sederhana dari √75 + √48 − √12 adalah …",
+      "opsi": {
+        "A": "6√3",
+        "B": "7√3",
+        "C": "8√3",
+        "D": "9√3",
+        "E": "11√3"
+      },
+      "kunci": "B",
+      "pembahasan": "Sederhanakan masing-masing bentuk akar: √75 = 5√3, √48 = 4√3, dan √12 = 2√3. Maka 5√3 + 4√3 − 2√3 = 7√3."
+    },
+    {
+      "id": "Q04",
+      "nomor": 4,
+      "indikator_id": "IND-01",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Nilai dari ²log 24 + ²log 4 − ²log 12 adalah …",
+      "opsi": {
+        "A": "3",
+        "B": "4",
+        "C": "6",
+        "D": "8",
+        "E": "12"
+      },
+      "kunci": "A",
+      "pembahasan": "Dengan sifat logaritma, ²log 24 + ²log 4 − ²log 12 = ²log((24 × 4) ÷ 12) = ²log 8 = ²log 2³ = 3."
+    },
+    {
+      "id": "Q05",
+      "nomor": 5,
+      "indikator_id": "IND-01",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Bentuk rasional dari pecahan 6 / (√5 − √2) adalah …",
+      "opsi": {
+        "A": "√5 + √2",
+        "B": "2√5 − 2√2",
+        "C": "3√5 + 3√2",
+        "D": "6√5 + 6√2",
+        "E": "2√5 + 2√2"
+      },
+      "kunci": "E",
+      "pembahasan": "Kalikan pembilang dan penyebut dengan sekawan (√5 + √2): 6(√5 + √2) / ((√5)² − (√2)²) = 6(√5 + √2) / (5 − 2) = 2(√5 + √2) = 2√5 + 2√2."
+    },
+    {
+      "id": "Q06",
+      "nomor": 6,
+      "indikator_id": "IND-02",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Akar-akar persamaan kuadrat x² − 7x + 12 = 0 adalah …",
+      "opsi": {
+        "A": "x = −3 atau x = −4",
+        "B": "x = 3 atau x = 4",
+        "C": "x = 2 atau x = 6",
+        "D": "x = −2 atau x = 6",
+        "E": "x = 1 atau x = 12"
+      },
+      "kunci": "B",
+      "pembahasan": "Faktorkan persamaan: x² − 7x + 12 = (x − 3)(x − 4) = 0. Jadi, x = 3 atau x = 4."
+    },
+    {
+      "id": "Q07",
+      "nomor": 7,
+      "indikator_id": "IND-02",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Jika x₁ dan x₂ adalah akar-akar dari 2x² − 8x + 6 = 0, maka nilai x₁² + x₂² adalah …",
+      "opsi": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12",
+        "E": "16"
+      },
+      "kunci": "C",
+      "pembahasan": "Dari 2x² − 8x + 6 = 0 diperoleh x₁ + x₂ = −b/a = 8/2 = 4 dan x₁·x₂ = c/a = 6/2 = 3. Maka x₁² + x₂² = (x₁ + x₂)² − 2x₁·x₂ = 4² − 2(3) = 16 − 6 = 10."
+    },
+    {
+      "id": "Q08",
+      "nomor": 8,
+      "indikator_id": "IND-02",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Diketahui sistem persamaan 2x + y = 11 dan x − y = 1. Nilai dari 3x + 2y adalah …",
+      "opsi": {
+        "A": "12",
+        "B": "14",
+        "C": "16",
+        "D": "18",
+        "E": "21"
+      },
+      "kunci": "D",
+      "pembahasan": "Jumlahkan kedua persamaan: (2x + y) + (x − y) = 11 + 1 ⇒ 3x = 12 ⇒ x = 4. Substitusikan ke x − y = 1 sehingga y = 3. Maka 3x + 2y = 3(4) + 2(3) = 12 + 6 = 18."
+    },
+    {
+      "id": "Q09",
+      "nomor": 9,
+      "indikator_id": "IND-02",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Himpunan penyelesaian pertidaksamaan 3(x − 2) ≤ 5x + 4 untuk x ∈ ℝ adalah …",
+      "opsi": {
+        "A": "x ≥ −5",
+        "B": "x ≤ −5",
+        "C": "x ≥ 5",
+        "D": "x ≤ 5",
+        "E": "x ≥ −1"
+      },
+      "kunci": "A",
+      "pembahasan": "Jabarkan ruas kiri: 3x − 6 ≤ 5x + 4 ⇒ −6 − 4 ≤ 5x − 3x ⇒ −10 ≤ 2x ⇒ x ≥ −5."
+    },
+    {
+      "id": "Q10",
+      "nomor": 10,
+      "indikator_id": "IND-02",
+      "level": "L3",
+      "tipe": "pg",
+      "pertanyaan": "Harga 2 buku dan 3 pulpen adalah Rp21.000. Harga 3 buku dan 1 pulpen juga Rp21.000. Jika Ani membeli 1 buku dan 2 pulpen, ia harus membayar …",
+      "opsi": {
+        "A": "Rp9.000",
+        "B": "Rp10.000",
+        "C": "Rp10.500",
+        "D": "Rp11.000",
+        "E": "Rp12.000"
+      },
+      "kunci": "E",
+      "pembahasan": "Misal b = harga buku dan p = harga pulpen. Dari 3b + p = 21.000 ⇒ p = 21.000 − 3b. Substitusi ke 2b + 3p = 21.000: 2b + 63.000 − 9b = 21.000 ⇒ 7b = 42.000 ⇒ b = 6.000, lalu p = 3.000. Maka b + 2p = 6.000 + 6.000 = Rp12.000."
+    },
+    {
+      "id": "Q11",
+      "nomor": 11,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Diketahui fungsi f(x) = 2x + 3 dan g(x) = x² − 1. Nilai dari (f ∘ g)(2) adalah …",
+      "opsi": {
+        "A": "5",
+        "B": "7",
+        "C": "9",
+        "D": "11",
+        "E": "13"
+      },
+      "kunci": "C",
+      "pembahasan": "Hitung terlebih dahulu g(2) = 2² − 1 = 3. Selanjutnya substitusi ke f: (f ∘ g)(2) = f(g(2)) = f(3) = 2(3) + 3 = 9."
+    },
+    {
+      "id": "Q12",
+      "nomor": 12,
+      "indikator_id": "IND-03",
+      "level": "L3",
+      "tipe": "pg",
+      "pertanyaan": "Invers dari fungsi f(x) = (2x − 5) / (x + 1), x ≠ −1 adalah f⁻¹(x) = …",
+      "opsi": {
+        "A": "(x − 5) / (x − 2)",
+        "B": "(x + 5) / (2 − x)",
+        "C": "(x + 5) / (x − 2)",
+        "D": "(2x + 5) / (x − 1)",
+        "E": "(5 − x) / (x + 2)"
+      },
+      "kunci": "B",
+      "pembahasan": "Misalkan y = (2x − 5)/(x + 1) ⇒ yx + y = 2x − 5 ⇒ yx − 2x = −y − 5 ⇒ x(y − 2) = −(y + 5) ⇒ x = (y + 5)/(2 − y). Jadi f⁻¹(x) = (x + 5)/(2 − x)."
+    },
+    {
+      "id": "Q13",
+      "nomor": 13,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Pada suatu barisan aritmetika diketahui suku ke-3 adalah 11 dan suku ke-7 adalah 23. Suku ke-15 barisan tersebut adalah …",
+      "opsi": {
+        "A": "41",
+        "B": "43",
+        "C": "45",
+        "D": "47",
+        "E": "49"
+      },
+      "kunci": "D",
+      "pembahasan": "U₇ − U₃ = 4b ⇒ 23 − 11 = 4b ⇒ b = 3. Dari U₃ = a + 2b = 11 ⇒ a + 6 = 11 ⇒ a = 5. Maka U₁₅ = a + 14b = 5 + 14(3) = 47."
+    },
+    {
+      "id": "Q14",
+      "nomor": 14,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Jumlah 10 suku pertama dari deret aritmetika 4 + 7 + 10 + 13 + … adalah …",
+      "opsi": {
+        "A": "175",
+        "B": "165",
+        "C": "155",
+        "D": "180",
+        "E": "190"
+      },
+      "kunci": "A",
+      "pembahasan": "Diketahui a = 4, b = 3, dan n = 10. Gunakan rumus Sₙ = (n/2)(2a + (n − 1)b) = (10/2)(2(4) + 9(3)) = 5(8 + 27) = 5 × 35 = 175."
+    },
+    {
+      "id": "Q15",
+      "nomor": 15,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Jumlah deret geometri tak hingga 18 + 6 + 2 + 2/3 + … adalah …",
+      "opsi": {
+        "A": "21",
+        "B": "24",
+        "C": "25",
+        "D": "26",
+        "E": "27"
+      },
+      "kunci": "E",
+      "pembahasan": "Deret memiliki suku pertama a = 18 dan rasio r = 6/18 = 1/3 (konvergen karena |r| < 1). Maka S∞ = a / (1 − r) = 18 / (1 − 1/3) = 18 / (2/3) = 27."
+    },
+    {
+      "id": "Q16",
+      "nomor": 16,
+      "indikator_id": "IND-04",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Segitiga ABC siku-siku di B. Jika panjang AB = 9 cm dan BC = 12 cm, maka panjang sisi miring AC adalah …",
+      "opsi": {
+        "A": "13 cm",
+        "B": "14 cm",
+        "C": "15 cm",
+        "D": "16 cm",
+        "E": "18 cm"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan teorema Pythagoras: AC = √(AB² + BC²) = √(9² + 12²) = √(81 + 144) = √225 = 15 cm."
+    },
+    {
+      "id": "Q17",
+      "nomor": 17,
+      "indikator_id": "IND-04",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Nilai dari sin 30° + cos 60° − tan 45° adalah …",
+      "opsi": {
+        "A": "0",
+        "B": "1/2",
+        "C": "1",
+        "D": "−1/2",
+        "E": "2"
+      },
+      "kunci": "A",
+      "pembahasan": "Gunakan nilai sudut istimewa: sin 30° = 1/2, cos 60° = 1/2, dan tan 45° = 1. Sehingga 1/2 + 1/2 − 1 = 0."
+    },
+    {
+      "id": "Q18",
+      "nomor": 18,
+      "indikator_id": "IND-04",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Diketahui sin α = 3/5 dengan α adalah sudut lancip. Nilai cos α + tan α adalah …",
+      "opsi": {
+        "A": "7/5",
+        "B": "27/20",
+        "C": "29/20",
+        "D": "31/20",
+        "E": "33/20"
+      },
+      "kunci": "D",
+      "pembahasan": "Karena α di kuadran I, sisi samping = √(5² − 3²) = 4. Jadi cos α = 4/5 dan tan α = 3/4. Maka cos α + tan α = 4/5 + 3/4 = 16/20 + 15/20 = 31/20."
+    },
+    {
+      "id": "Q19",
+      "nomor": 19,
+      "indikator_id": "IND-04",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Jarak antara titik A(2, −1) dan titik B(5, 3) pada bidang Kartesius adalah …",
+      "opsi": {
+        "A": "4 satuan",
+        "B": "5 satuan",
+        "C": "6 satuan",
+        "D": "7 satuan",
+        "E": "√17 satuan"
+      },
+      "kunci": "B",
+      "pembahasan": "Rumus jarak dua titik: d = √((x₂ − x₁)² + (y₂ − y₁)²) = √((5 − 2)² + (3 − (−1))²) = √(3² + 4²) = √25 = 5 satuan."
+    },
+    {
+      "id": "Q20",
+      "nomor": 20,
+      "indikator_id": "IND-04",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Titik P(3, −4) direfleksikan terhadap sumbu-X, kemudian ditranslasikan oleh T = (2, 5). Koordinat bayangan akhir titik P adalah …",
+      "opsi": {
+        "A": "(−1, 9)",
+        "B": "(5, 1)",
+        "C": "(1, 9)",
+        "D": "(5, −9)",
+        "E": "(5, 9)"
+      },
+      "kunci": "E",
+      "pembahasan": "Refleksi terhadap sumbu-X memetakan (x, y) ke (x, −y), sehingga P(3, −4) → P'(3, 4). Lanjutkan translasi T(2, 5): P''(3 + 2, 4 + 5) = P''(5, 9)."
+    },
+    {
+      "id": "Q21",
+      "nomor": 21,
+      "indikator_id": "IND-05",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Nilai dari lim (x→3) (x² − 9) / (x − 3) adalah …",
+      "opsi": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "0",
+        "E": "Tidak ada"
+      },
+      "kunci": "B",
+      "pembahasan": "Faktorkan pembilang untuk menghilangkan bentuk tak tentu 0/0: (x² − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3 (untuk x ≠ 3). Substitusi x = 3 menghasilkan 3 + 3 = 6."
+    },
+    {
+      "id": "Q22",
+      "nomor": 22,
+      "indikator_id": "IND-05",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Nilai dari lim (x→∞) (6x² − 4x + 1) / (2x² + 5x − 3) adalah …",
+      "opsi": {
+        "A": "0",
+        "B": "2",
+        "C": "3",
+        "D": "6",
+        "E": "∞"
+      },
+      "kunci": "C",
+      "pembahasan": "Karena derajat pembilang sama dengan derajat penyebut (sama-sama x²), nilai limit saat x → ∞ adalah perbandingan koefisien pangkat tertinggi: 6 / 2 = 3."
+    },
+    {
+      "id": "Q23",
+      "nomor": 23,
+      "indikator_id": "IND-05",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Jika f(x) = 3x³ − 4x² + 5x − 7, maka nilai turunan pertama f'(2) adalah …",
+      "opsi": {
+        "A": "19",
+        "B": "21",
+        "C": "23",
+        "D": "25",
+        "E": "27"
+      },
+      "kunci": "D",
+      "pembahasan": "Turunkan tiap suku: f'(x) = 9x² − 8x + 5. Substitusi x = 2: f'(2) = 9(4) − 8(2) + 5 = 36 − 16 + 5 = 25."
+    },
+    {
+      "id": "Q24",
+      "nomor": 24,
+      "indikator_id": "IND-05",
+      "level": "L3",
+      "tipe": "pg",
+      "pertanyaan": "Nilai maksimum dari fungsi f(x) = −x² + 6x − 5 adalah …",
+      "opsi": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "3",
+        "E": "9"
+      },
+      "kunci": "A",
+      "pembahasan": "Syarat stasioner f'(x) = 0 ⇒ −2x + 6 = 0 ⇒ x = 3. Karena koefisien x² negatif, f(3) adalah nilai maksimum: f(3) = −(3)² + 6(3) − 5 = −9 + 18 − 5 = 4."
+    },
+    {
+      "id": "Q25",
+      "nomor": 25,
+      "indikator_id": "IND-05",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Hasil dari integral tentu ∫₀² (3x² + 2x) dx adalah …",
+      "opsi": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "11",
+        "E": "12"
+      },
+      "kunci": "E",
+      "pembahasan": "Antiturunan dari 3x² + 2x adalah x³ + x². Evaluasi pada batas [0, 2]: (2³ + 2²) − (0³ + 0²) = (8 + 4) − 0 = 12."
+    },
+    {
+      "id": "Q26",
+      "nomor": 26,
+      "indikator_id": "IND-06",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Rata-rata (mean) dari data nilai ulangan 6, 8, 5, 9, 7, 10, 4 adalah …",
+      "opsi": {
+        "A": "6",
+        "B": "6,5",
+        "C": "7",
+        "D": "7,5",
+        "E": "8"
+      },
+      "kunci": "C",
+      "pembahasan": "Jumlah seluruh data = 6 + 8 + 5 + 9 + 7 + 10 + 4 = 49. Banyak data = 7. Rata-rata = 49 ÷ 7 = 7."
+    },
+    {
+      "id": "Q27",
+      "nomor": 27,
+      "indikator_id": "IND-06",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Median dari data 12, 7, 9, 15, 8, 10, 14, 11 adalah …",
+      "opsi": {
+        "A": "10",
+        "B": "10,5",
+        "C": "11",
+        "D": "11,5",
+        "E": "12"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutkan data dari terkecil: 7, 8, 9, 10, 11, 12, 14, 15. Karena ada 8 data (genap), median adalah rata-rata data ke-4 dan ke-5: (10 + 11) ÷ 2 = 10,5."
+    },
+    {
+      "id": "Q28",
+      "nomor": 28,
+      "indikator_id": "IND-06",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Banyak cara memilih 3 pengurus inti berbeda (ketua, sekretaris, dan bendahara) dari 6 orang calon adalah …",
+      "opsi": {
+        "A": "20",
+        "B": "60",
+        "C": "90",
+        "D": "120",
+        "E": "216"
+      },
+      "kunci": "D",
+      "pembahasan": "Karena jabatan berbeda, urutan diperhatikan sehingga gunakan permutasi P(6, 3) = 6 × 5 × 4 = 120 cara."
+    },
+    {
+      "id": "Q29",
+      "nomor": 29,
+      "indikator_id": "IND-06",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Dua buah dadu bersisi enam dilempar bersamaan satu kali. Peluang munculnya mata dadu berjumlah 7 adalah …",
+      "opsi": {
+        "A": "1/6",
+        "B": "1/9",
+        "C": "5/36",
+        "D": "7/36",
+        "E": "1/4"
+      },
+      "kunci": "A",
+      "pembahasan": "Ruang sampel n(S) = 6 × 6 = 36. Pasangan berjumlah 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) sehingga n(A) = 6. Peluang = 6/36 = 1/6."
+    },
+    {
+      "id": "Q30",
+      "nomor": 30,
+      "indikator_id": "IND-06",
+      "level": "L3",
+      "tipe": "pg",
+      "pertanyaan": "Sebuah kotak berisi 5 bola merah dan 3 bola biru. Jika 2 bola diambil sekaligus secara acak, peluang keduanya berwarna merah adalah …",
+      "opsi": {
+        "A": "3/14",
+        "B": "1/4",
+        "C": "5/16",
+        "D": "10/21",
+        "E": "5/14"
+      },
+      "kunci": "E",
+      "pembahasan": "Banyak cara mengambil 2 bola dari 8 bola: C(8,2) = (8×7)/2 = 28. Banyak cara mengambil 2 bola merah dari 5: C(5,2) = (5×4)/2 = 10. Peluang = 10/28 = 5/14."
+    }
+  ]
+}

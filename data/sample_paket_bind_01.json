@@ -1,0 +1,536 @@
+{
+  "package_id": "BIND-TKA-01",
+  "mapel": "Bahasa Indonesia",
+  "paket": "Paket 01 - Simulasi TKA",
+  "jenjang": "SMA/SMK",
+  "versi": "1.0.0",
+  "durasi_menit": 60,
+  "kode_akses": "",
+  "deskripsi": "Paket simulasi Tes Kemampuan Akademik (TKA) Bahasa Indonesia (4 opsi A–D) mencakup 6 indikator pemahaman bacaan, struktur teks, kebahasaan, EYD V, dan apresiasi sastra.",
+  "kisi_kisi": [
+    {
+      "id": "IND-01",
+      "topik": "Ide Pokok & Informasi Tersurat",
+      "indikator": "Menentukan ide pokok paragraf, gagasan utama teks, dan fakta tersurat dalam bacaan informasional.",
+      "level": "L1–L2",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-02",
+      "topik": "Inferensi & Informasi Tersirat",
+      "indikator": "Menyimpulkan makna tersirat, tujuan penulis, dan makna kata/istilah berdasarkan konteks kalimat.",
+      "level": "L2–L3",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-03",
+      "topik": "Struktur & Koherensi Teks",
+      "indikator": "Mengidentifikasi kalimat utama, konjungsi antarkalimat, kalimat tidak padu, dan urutan paragraf yang logis.",
+      "level": "L2",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-04",
+      "topik": "Kebahasaan & Kalimat Efektif",
+      "indikator": "Memperbaiki kalimat tidak efektif, kata baku, bentuk imbuhan, serta ketepatan pilihan kata (diksi).",
+      "level": "L1–L2",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-05",
+      "topik": "Ejaan & Tanda Baca (EYD V)",
+      "indikator": "Menerapkan penulisan huruf kapital, kata depan/imbuhan di-, tanda koma, serta penulisan judul sesuai EYD V.",
+      "level": "L1–L2",
+      "jumlah_soal": 5
+    },
+    {
+      "id": "IND-06",
+      "topik": "Sastra & Teks Argumentasi",
+      "indikator": "Menganalisis amanat, majas, sudut pandang karya sastra, serta membedakan fakta dan opini dalam teks argumentasi.",
+      "level": "L2–L3",
+      "jumlah_soal": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "BI01",
+      "nomor": 1,
+      "indikator_id": "IND-01",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah paragraf berikut!\n\"Sampah plastik membutuhkan ratusan tahun untuk terurai secara alami di tanah. Penumpukan plastik di sungai juga dapat menyumbat aliran air dan memicu banjir saat musim hujan. Selain itu, partikel mikroplastik yang terbawa ke laut berisiko masuk ke rantai makanan manusia.\"\nIde pokok paragraf tersebut adalah …",
+      "opsi": {
+        "A": "Cara daur ulang sampah plastik rumah tangga",
+        "B": "Dampak negatif sampah plastik bagi lingkungan dan manusia",
+        "C": "Penyebab utama terjadinya banjir pada musim hujan",
+        "D": "Jenis-jenis plastik yang mudah terurai di tanah"
+      },
+      "kunci": "B",
+      "pembahasan": "Seluruh kalimat memaparkan akibat buruk sampah plastik: sulit terurai, menyumbat sungai hingga memicu banjir, dan bahaya mikroplastik bagi rantai makanan manusia."
+    },
+    {
+      "id": "BI02",
+      "nomor": 2,
+      "indikator_id": "IND-01",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah kutipan berikut!\n\"Pada tahun 2024, perpustakaan daerah mencatat peningkatan kunjungan pelajar sebesar 35 persen dibandingkan tahun sebelumnya. Peningkatan ini terjadi setelah ruang baca digital dan layanan peminjaman buku daring resmi diluncurkan.\"\nInformasi yang sesuai dengan kutipan tersebut adalah …",
+      "opsi": {
+        "A": "Jumlah koleksi buku cetak berkurang 35 persen pada 2024.",
+        "B": "Perpustakaan daerah hanya melayani pelajar secara daring.",
+        "C": "Kunjungan pelajar meningkat setelah adanya ruang baca digital dan peminjaman daring.",
+        "D": "Layanan peminjaman buku daring ditutup pada tahun 2024."
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat kedua menyatakan secara tersurat bahwa peningkatan kunjungan pelajar terjadi setelah peluncuran ruang baca digital dan layanan peminjaman buku daring."
+    },
+    {
+      "id": "BI03",
+      "nomor": 3,
+      "indikator_id": "IND-01",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah paragraf berikut!\n\"Tidur yang cukup selama 7–8 jam setiap malam berperan penting dalam memperkuat daya ingat remaja. Selama tidur, otak mengolah informasi yang dipelajari pada siang hari sehingga lebih mudah diingat kembali.\"\nPernyataan yang tepat berdasarkan teks adalah …",
+      "opsi": {
+        "A": "Otak berhenti bekerja sepenuhnya ketika seseorang sedang tidur.",
+        "B": "Remaja sebaiknya tidur kurang dari 6 jam agar produktif.",
+        "C": "Informasi yang dipelajari siang hari sulit diingat jika tidur cukup.",
+        "D": "Tidur 7–8 jam membantu otak mengolah informasi dan memperkuat daya ingat."
+      },
+      "kunci": "D",
+      "pembahasan": "Fakta tersurat dalam teks menyatakan tidur cukup 7–8 jam memperkuat daya ingat karena otak mengolah informasi yang dipelajari pada siang hari."
+    },
+    {
+      "id": "BI04",
+      "nomor": 4,
+      "indikator_id": "IND-01",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Perhatikan paragraf berikut!\n\"Energi surya semakin diminati karena sumbernya melimpah dan ramah lingkungan. Pemasangan panel surya di atap rumah kini kian terjangkau seiring perkembangan teknologi. Di banyak kota besar, warga mulai memanfaatkannya untuk menekan tagihan listrik bulanan.\"\nGagasan utama paragraf tersebut terletak pada …",
+      "opsi": {
+        "A": "Awal paragraf (deduktif)",
+        "B": "Akhir paragraf (induktif)",
+        "C": "Awal dan akhir paragraf (campuran)",
+        "D": "Tengah paragraf (ineratif)"
+      },
+      "kunci": "A",
+      "pembahasan": "Kalimat pertama memuat pernyataan umum bahwa energi surya semakin diminati. Kalimat kedua dan ketiga menjelaskan alasan serta contoh pemanfaatannya (pola deduktif)."
+    },
+    {
+      "id": "BI05",
+      "nomor": 5,
+      "indikator_id": "IND-01",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah teks berikut!\n\"Tanaman mangrove mampu menahan abrasi pantai karena akarnya yang rapat memecah gelombang laut. Ekosistem mangrove juga menjadi tempat hidup berbagai jenis ikan, kepiting, dan burung air.\"\nManfaat ganda mangrove yang dijelaskan secara tersurat adalah …",
+      "opsi": {
+        "A": "Menghasilkan kayu bangunan dan obat tradisional",
+        "B": "Menjernihkan air laut dan mencegah pasang surut",
+        "C": "Menahan abrasi pantai sekaligus menjadi habitat satwa",
+        "D": "Mengurangi curah hujan dan menghambat angin darat"
+      },
+      "kunci": "C",
+      "pembahasan": "Dua manfaat tersurat dalam teks adalah menahan abrasi pantai serta menjadi tempat hidup (habitat) ikan, kepiting, dan burung air."
+    },
+    {
+      "id": "BI06",
+      "nomor": 6,
+      "indikator_id": "IND-02",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah kalimat berikut!\n\"Pemerintah mendorong hilirisasi komoditas tambang agar produk yang diekspor memiliki nilai tambah lebih tinggi.\"\nMakna kata \"hilirisasi\" pada kalimat tersebut adalah …",
+      "opsi": {
+        "A": "Pengiriman bahan mentah langsung ke luar negeri",
+        "B": "Pengolahan bahan mentah menjadi barang setengah jadi atau barang jadi",
+        "C": "Penutupan seluruh tambang untuk konservasi hutan",
+        "D": "Penurunan harga jual komoditas di pasar domestik"
+      },
+      "kunci": "B",
+      "pembahasan": "Dalam konteks ekonomi dan kalimat di atas, hilirisasi berarti proses pengolahan bahan baku/mentah menjadi produk bernilai tambah lebih tinggi sebelum dipasarkan."
+    },
+    {
+      "id": "BI07",
+      "nomor": 7,
+      "indikator_id": "IND-02",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah kutipan teks berikut!\n\"Setiap kali jam pelajaran usai, Rani tidak pernah langsung pulang. Ia memilih duduk di sudut perpustakaan untuk merangkum catatan hari itu dan berlatih mengerjakan soal-soal tahun lalu.\"\nSimpulan sifat Rani berdasarkan teks adalah …",
+      "opsi": {
+        "A": "Pemalu dan enggan bergaul dengan teman",
+        "B": "Ambisius dan tidak menyukai kerja sama",
+        "C": "Terlambat memahami materi pelajaran di kelas",
+        "D": "Tekun dan disiplin dalam belajar"
+      },
+      "kunci": "D",
+      "pembahasan": "Kebiasaan Rani merangkum catatan dan rutin berlatih soal sepulang sekolah menunjukkan sikap tekun dan disiplin."
+    },
+    {
+      "id": "BI08",
+      "nomor": 8,
+      "indikator_id": "IND-02",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah penggalan teks berikut!\n\"Sebelum membeli barang secara daring, periksa ulasan pembeli lain, bandingkan harga antar toko, dan pastikan metode pembayaran melalui rekening resmi platform.\"\nTujuan utama penulis menulis teks tersebut adalah …",
+      "opsi": {
+        "A": "Mengajak pembaca berhati-hati dan cermat saat berbelanja daring",
+        "B": "Melarang pembaca menggunakan aplikasi belanja daring",
+        "C": "Mempromosikan salah satu toko daring tertentu",
+        "D": "Menceritakan pengalaman pribadi saat berbelanja di pasar"
+      },
+      "kunci": "A",
+      "pembahasan": "Langkah-langkah yang disarankan (cek ulasan, bandingkan harga, gunakan pembayaran resmi) bertujuan mengingatkan pembaca agar aman dan cermat saat belanja daring."
+    },
+    {
+      "id": "BI09",
+      "nomor": 9,
+      "indikator_id": "IND-02",
+      "level": "L3",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah teks berikut!\n\"Lampu di seluruh lorong sekolah sudah dimatikan sejak pukul 15.00. Akan tetapi, tagihan listrik sekolah bulan ini tetap meningkat karena pendingin ruangan di tiga ruang laboratorium sering lupa dimatikan.\"\nSimpulan yang paling logis dari bacaan tersebut adalah …",
+      "opsi": {
+        "A": "Mematikan lampu lorong tidak berpengaruh sama sekali terhadap listrik.",
+        "B": "Penghematan listrik perlu dilakukan secara menyeluruh, termasuk pada perangkat berdaya besar seperti pendingin ruangan.",
+        "C": "Ruang laboratorium seharusnya tidak menggunakan peralatan listrik.",
+        "D": "Tagihan listrik selalu naik setiap bulan meskipun tidak ada alat menyala."
+      },
+      "kunci": "B",
+      "pembahasan": "Meski lampu lorong dimatikan, AC yang dibiarkan menyala membuat tagihan tetap naik; artinya penghematan harus mencakup semua perangkat, terutama yang berdaya besar."
+    },
+    {
+      "id": "BI10",
+      "nomor": 10,
+      "indikator_id": "IND-02",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Kalimat \"Inovasi guru tersebut menjadi oase di tengah keterbatasan fasilitas belajar\" menggunakan kata \"oase\" yang bermakna kias …",
+      "opsi": {
+        "A": "Sumber air di padang pasir",
+        "B": "Hambatan baru dalam pembelajaran",
+        "C": "Sumber harapan atau penyelesaian yang menyegarkan",
+        "D": "Beban tambahan bagi sekolah terpencil"
+      },
+      "kunci": "C",
+      "pembahasan": "Secara konotatif/kias, \"oase\" melambangkan harapan, kelegaan, atau solusi yang muncul di tengah situasi yang serba terbatas."
+    },
+    {
+      "id": "BI11",
+      "nomor": 11,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Perhatikan dua kalimat berikut!\n(1) Hujan turun sangat deras sejak dini hari.\n(2) …, jadwal upacara bendera di lapangan dipindahkan ke aula sekolah.\nKonjungsi antarkalimat yang paling tepat untuk melengkapi kalimat (2) adalah …",
+      "opsi": {
+        "A": "Sebaliknya",
+        "B": "Oleh karena itu",
+        "C": "Namun",
+        "D": "Meskipun demikian"
+      },
+      "kunci": "B",
+      "pembahasan": "Hubungan kalimat (1) dan (2) adalah sebab–akibat, sehingga konjungsi antarkalimat yang tepat adalah \"Oleh karena itu\"."
+    },
+    {
+      "id": "BI12",
+      "nomor": 12,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Perhatikan paragraf berikut!\n(1) Membaca buku cetak sebelum tidur membantu menurunkan ketegangan mata akibat layar gawai. (2) Kegiatan ini juga menenangkan pikiran sehingga kualitas tidur meningkat. (3) Harga gawai keluaran terbaru semakin bervariasi di pasaran. (4) Kebiasaan sederhana tersebut layak diterapkan setiap malam.\nKalimat yang tidak padu dalam paragraf di atas adalah nomor …",
+      "opsi": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "kunci": "C",
+      "pembahasan": "Paragraf membahas manfaat membaca buku cetak sebelum tidur, sedangkan kalimat (3) membahas variasi harga gawai sehingga menyimpang dari ide pokok."
+    },
+    {
+      "id": "BI13",
+      "nomor": 13,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Urutan kalimat acak berikut agar menjadi paragraf prosedur yang padu adalah …\n(1) Tuangkan air panas secukupnya ke dalam cangkir.\n(2) Siapkan satu kantong teh celup dan gula sesuai selera.\n(3) Aduk hingga gula larut dan teh siap dinikmati.\n(4) Celupkan kantong teh beberapa kali hingga air berubah warna.",
+      "opsi": {
+        "A": "(2) - (1) - (4) - (3)",
+        "B": "(1) - (2) - (3) - (4)",
+        "C": "(2) - (4) - (1) - (3)",
+        "D": "(4) - (2) - (1) - (3)"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan logis membuat teh: siapkan bahan (2) → tuangkan air panas (1) → celupkan kantong teh (4) → aduk hingga siap dinikmati (3)."
+    },
+    {
+      "id": "BI14",
+      "nomor": 14,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah kalimat berikut!\n\"Tim riset telah menguji sampel air sungai tersebut. Hasilnya menunjukkan kadar oksigen terlarut masih berada dalam ambang aman.\"\nKata ganti/rujukan \"nya\" pada kata \"Hasilnya\" merujuk pada …",
+      "opsi": {
+        "A": "Tim riset",
+        "B": "Sampel air",
+        "C": "Kadar oksigen",
+        "D": "Pengujian sampel air sungai"
+      },
+      "kunci": "D",
+      "pembahasan": "Kata \"Hasilnya\" merujuk pada hasil kegiatan yang baru disebutkan pada kalimat sebelumnya, yakni pengujian sampel air sungai tersebut."
+    },
+    {
+      "id": "BI15",
+      "nomor": 15,
+      "indikator_id": "IND-03",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Bagian dalam struktur teks eksplanasi yang berisi gambaran umum tentang fenomena alam atau sosial yang akan dijelaskan disebut …",
+      "opsi": {
+        "A": "Pernyataan umum",
+        "B": "Resolusi",
+        "C": "Komplikasi",
+        "D": "Orientasi tokoh"
+      },
+      "kunci": "A",
+      "pembahasan": "Struktur teks eksplanasi terdiri atas pernyataan umum (identifikasi fenomena), urutan sebab akibat, dan interpretasi/penutup."
+    },
+    {
+      "id": "BI16",
+      "nomor": 16,
+      "indikator_id": "IND-04",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Manakah kelompok kata berikut yang seluruhnya merupakan kata baku sesuai KBBI?",
+      "opsi": {
+        "A": "apotik, aktifitas, resiko",
+        "B": "apotek, aktivitas, risiko",
+        "C": "apotek, aktifitas, risiko",
+        "D": "apotik, aktivitas, resiko"
+      },
+      "kunci": "B",
+      "pembahasan": "Bentuk baku dalam KBBI adalah \"apotek\" (bukan apotik), \"aktivitas\" (bukan aktifitas), dan \"risiko\" (bukan resiko)."
+    },
+    {
+      "id": "BI17",
+      "nomor": 17,
+      "indikator_id": "IND-04",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Kalimat berikut tidak efektif karena pemborosan kata (pleonasme):\n\"Para siswa-siswa diharapkan agar supaya segera masuk ke dalam ruang ujian.\"\nPerbaikan kalimat tersebut agar menjadi efektif adalah …",
+      "opsi": {
+        "A": "Para siswa-siswa segera masuk ke ruang ujian.",
+        "B": "Siswa-siswa agar supaya masuk ke dalam ruang ujian.",
+        "C": "Para siswa diharapkan segera masuk ke ruang ujian.",
+        "D": "Semua para siswa diharapkan masuk ke dalam ujian."
+      },
+      "kunci": "C",
+      "pembahasan": "Hilangkan pengulangan jamak (\"para siswa-siswa\" → \"para siswa\") dan konjungsi ganda (\"agar supaya\" → cukup \"diharapkan segera\")."
+    },
+    {
+      "id": "BI18",
+      "nomor": 18,
+      "indikator_id": "IND-04",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Penggunaan imbuhan me- yang tepat terdapat pada kata dalam kalimat …",
+      "opsi": {
+        "A": "Mereka sedang memraktekkan hasil penelitiannya di laboratorium.",
+        "B": "Panitia berusaha mensukseskan lomba karya tulis ilmiah tahun ini.",
+        "C": "Guru meminta siswa merubah paragraf pembuka agar lebih ringkas.",
+        "D": "Wali kelas memengaruhi semangat belajar siswa melalui pendampingan rutin."
+      },
+      "kunci": "D",
+      "pembahasan": "Kata dasar \"pengaruh\" berawalan huruf P diikuti vokal sehingga luluh menjadi \"memengaruhi\". Bentuk baku lainnya: mempraktikkan, menyukseskan, dan mengubah."
+    },
+    {
+      "id": "BI19",
+      "nomor": 19,
+      "indikator_id": "IND-04",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Manakah kalimat berikut yang memiliki pilihan kata (diksi) paling tepat untuk laporan resmi?",
+      "opsi": {
+        "A": "Berdasarkan hasil observasi, tingkat literasi siswa meningkat secara signifikan.",
+        "B": "Kalau dilihat-lihat, kemampuan baca anak-anak makin oke banget.",
+        "C": "Dari pengamatan kemarin, kayaknya minat baca udah lumayan naik.",
+        "D": "Soal literasi siswa sekarang tuh jauh lebih sip dibandingkan dulu."
+      },
+      "kunci": "A",
+      "pembahasan": "Laporan resmi wajib menggunakan ragam bahasa baku dan objektif; pilihan A memenuhi kaidah tersebut secara tepat."
+    },
+    {
+      "id": "BI20",
+      "nomor": 20,
+      "indikator_id": "IND-04",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Kalimat \"Bagi peserta yang membawa gawai harap dititipkan di meja panitia\" belum memiliki kejelasan subjek. Perbaikan yang tepat adalah …",
+      "opsi": {
+        "A": "Bagi peserta membawa gawai harap dititipkan di meja panitia.",
+        "B": "Peserta yang membawa gawai harap menitipkannya di meja panitia.",
+        "C": "Kepada peserta yang membawa gawai dititipkan pada panitia.",
+        "D": "Untuk peserta membawa gawai harap dititipkan meja panitia."
+      },
+      "kunci": "B",
+      "pembahasan": "Menghapus kata depan \"bagi\" di awal kalimat menjadikan \"peserta yang membawa gawai\" jelas berfungsi sebagai subjek dan predikatnya aktif (\"menitipkannya\")."
+    },
+    {
+      "id": "BI21",
+      "nomor": 21,
+      "indikator_id": "IND-05",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Penulisan kata depan \"di\" yang benar sesuai EYD V terdapat pada kalimat …",
+      "opsi": {
+        "A": "Surat undangan itu sudah di kirim kemarin sore.",
+        "B": "Buku paket Matematika diletakkan diatas meja guru.",
+        "C": "Semua berkas pendaftaran diserahkan di ruang tata usaha.",
+        "D": "Pengumuman kelulusan dapat di lihat di papan informasi."
+      },
+      "kunci": "C",
+      "pembahasan": "Sebagai imbuhan pasif, \"diserahkan\" ditulis serangkai; sebagai kata depan penunjuk tempat, \"di ruang\" ditulis terpisah."
+    },
+    {
+      "id": "BI22",
+      "nomor": 22,
+      "indikator_id": "IND-05",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Penggunaan huruf kapital yang tepat sesuai EYD V terdapat pada kalimat …",
+      "opsi": {
+        "A": "Kami berlibur ke pulau Bali pada bulan agustus.",
+        "B": "Kakak membeli Gula Jawa dan Jeruk Bali di pasar.",
+        "C": "Ibu guru menjelaskan materi sejarah Perang dunia II.",
+        "D": "Festival budaya tersebut digelar di tepi Danau Toba pada bulan Mei."
+      },
+      "kunci": "D",
+      "pembahasan": "Unsur nama geografi (\"Danau Toba\") dan nama bulan (\"Mei\") ditulis dengan huruf kapital pada huruf awalnya."
+    },
+    {
+      "id": "BI23",
+      "nomor": 23,
+      "indikator_id": "IND-05",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Penggunaan tanda koma yang paling tepat terdapat pada kalimat …",
+      "opsi": {
+        "A": "Ibu membeli bayam, wortel, dan kentang di pasar pagi.",
+        "B": "Ibu membeli bayam wortel, dan kentang, di pasar pagi.",
+        "C": "Adik belajar matematika, tetapi, kakak membaca novel.",
+        "D": "Karena hujan deras lapangan upacara, menjadi becek."
+      },
+      "kunci": "A",
+      "pembahasan": "Dalam pemerincian tiga unsur atau lebih, tanda koma diletakkan di antara unsur-unsur tersebut termasuk sebelum kata penghubung \"dan\"."
+    },
+    {
+      "id": "BI24",
+      "nomor": 24,
+      "indikator_id": "IND-05",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Penulisan judul karya ilmiah yang sesuai kaidah EYD V adalah …",
+      "opsi": {
+        "A": "Pengaruh Literasi Digital Terhadap Hasil Belajar Siswa Di Kota Bandung",
+        "B": "Pengaruh Literasi Digital terhadap Hasil Belajar Siswa di Kota Bandung",
+        "C": "Pengaruh literasi digital terhadap hasil belajar siswa di kota bandung",
+        "D": "Pengaruh Literasi Digital Terhadap Hasil Belajar Siswa di kota Bandung"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada judul, setiap kata diawali huruf kapital kecuali kata tugas (\"terhadap\", \"di\") yang tidak berada di posisi awal; nama tempat \"Kota Bandung\" tetap berhuruf kapital."
+    },
+    {
+      "id": "BI25",
+      "nomor": 25,
+      "indikator_id": "IND-05",
+      "level": "L1",
+      "tipe": "pg",
+      "pertanyaan": "Penulisan tanda hubung yang tepat untuk kata ulang dan gabungan bilangan adalah …",
+      "opsi": {
+        "A": "anak2 itu datang pada tahun 1990an.",
+        "B": "anak anak itu datang pada tahun 1990-an.",
+        "C": "anak-anak itu datang pada tahun 1990-an.",
+        "D": "anak-anak itu datang pada tahun 1990an."
+      },
+      "kunci": "C",
+      "pembahasan": "Sesuai EYD V, kata ulang ditulis memakai tanda hubung (\"anak-anak\") dan rangkaian angka dengan akhiran -an juga memakai tanda hubung (\"1990-an\")."
+    },
+    {
+      "id": "BI26",
+      "nomor": 26,
+      "indikator_id": "IND-06",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Perhatikan kalimat berikut!\n\"Angin malam berbisik lirih di sela dedaunan cemara.\"\nMajas yang digunakan pada kalimat tersebut adalah …",
+      "opsi": {
+        "A": "Hiperbola",
+        "B": "Simile",
+        "C": "Ironi",
+        "D": "Personifikasi"
+      },
+      "kunci": "D",
+      "pembahasan": "Majas personifikasi melekatkan sifat atau tindakan manusia (\"berbisik\") pada benda mati atau gejala alam (\"angin malam\")."
+    },
+    {
+      "id": "BI27",
+      "nomor": 27,
+      "indikator_id": "IND-06",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Perhatikan kutipan cerita berikut!\n\"Aku menarik napas dalam-dalam sebelum melangkah ke panggung. Tanganku dingin, tetapi kutekadkan hati untuk membacakan puisiku sampai baris terakhir.\"\nSudut pandang yang digunakan pengarang adalah …",
+      "opsi": {
+        "A": "Orang pertama pelaku utama",
+        "B": "Orang ketiga serba tahu",
+        "C": "Orang kedua pengamat",
+        "D": "Orang ketiga terbatas"
+      },
+      "kunci": "A",
+      "pembahasan": "Penggunaan kata ganti \"aku\" dan \"-ku\" yang menjadi pusat peristiwa menunjukkan sudut pandang orang pertama pelaku utama."
+    },
+    {
+      "id": "BI28",
+      "nomor": 28,
+      "indikator_id": "IND-06",
+      "level": "L2",
+      "tipe": "pg",
+      "pertanyaan": "Manakah di antara kalimat berikut yang merupakan kalimat FAKTA?",
+      "opsi": {
+        "A": "Menurut saya, olahraga lari pagi adalah kegiatan paling menyenangkan.",
+        "B": "Proklamasi Kemerdekaan Indonesia dibacakan pada 17 Agustus 1945.",
+        "C": "Film dokumenter itu tampaknya akan meraih penghargaan tahun ini.",
+        "D": "Pelajaran sejarah seharusnya menjadi mata pelajaran favorit semua siswa."
+      },
+      "kunci": "B",
+      "pembahasan": "Kalimat B memuat peristiwa sejarah dengan tanggal pasti yang dapat dibuktikan kebenarannya secara objektif, sedangkan lainnya berupa pendapat/opini."
+    },
+    {
+      "id": "BI29",
+      "nomor": 29,
+      "indikator_id": "IND-06",
+      "level": "L3",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah penggalan cerpen berikut!\n\"Meskipun perahunya sempat bocor di tengah gelombang, Pak Harjo tetap menenangkan kedua anaknya dan menambal kayu dengan kain seadanya hingga mereka tiba di dermaga.\"\nAmanat yang terkandung dalam penggalan cerpen tersebut adalah …",
+      "opsi": {
+        "A": "Jangan pernah berlayar menggunakan perahu kayu.",
+        "B": "Biarkan orang lain menyelesaikan kesulitan kita.",
+        "C": "Tetap tenang dan berusaha mencari solusi saat menghadapi cobaan.",
+        "D": "Setiap perjalanan laut pasti berakhir dengan bahaya."
+      },
+      "kunci": "C",
+      "pembahasan": "Sikap Pak Harjo yang tidak panik dan sigap menambal perahu mengajarkan agar tetap tenang serta berusaha mengatasi kesulitan."
+    },
+    {
+      "id": "BI30",
+      "nomor": 30,
+      "indikator_id": "IND-06",
+      "level": "L3",
+      "tipe": "pg",
+      "pertanyaan": "Bacalah kalimat argumentasi berikut!\n\"Penggunaan transportasi umum wajib ditingkatkan karena dapat menekan kemacetan dan emisi gas buang di perkotaan.\"\nPernyataan yang paling tepat untuk mendukung argumen tersebut adalah …",
+      "opsi": {
+        "A": "Harga kendaraan pribadi perlu dinaikkan agar jalanan terlihat mewah.",
+        "B": "Transportasi umum tidak membutuhkan jadwal keberangkatan yang pasti.",
+        "C": "Warga kota lebih suka berjalan kaki sejauh 15 kilometer setiap hari.",
+        "D": "Satu bus kota berkapasitas 50 orang dapat menggantikan puluhan mobil pribadi di jalan raya."
+      },
+      "kunci": "D",
+      "pembahasan": "Data kapasitas satu bus menggantikan puluhan mobil pribadi secara logis dan terukur mendukung argumen penurunan kemacetan serta emisi gas buang."
+    }
+  ]
+}

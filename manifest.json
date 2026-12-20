@@ -1,0 +1,22 @@
+{
+  "id": "./?source=pwa",
+  "name": "TKA Offline Suite",
+  "short_name": "TKA Offline",
+  "description": "Aplikasi try-out offline 100% tanpa backend untuk simulasi Tes Kemampuan Akademik (TKA) — Mode Siswa & Mode Guru.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F6FA",
+  "theme_color": "#1E40AF",
+  "lang": "id",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
