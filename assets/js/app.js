@@ -390,10 +390,11 @@
 
     if (!hasData) return;
 
-    const pkgBadge = el('items-active-pkg-label');
-    if (pkgBadge) {
-      pkgBadge.textContent = pkg
-        ? (pkg.package_id + ' — ' + pkg.mapel + ' (' + (pkg.questions[0] && pkg.questions[0].opsi ? Object.keys(pkg.questions[0].opsi).length : '?') + ' opsi)')
+    const labelMode = 'Dikotomi (1/0)';
+    const pkgLabel = el('items-active-pkg-label');
+    if (pkgLabel) {
+      pkgLabel.textContent = pkg
+        ? (pkg.package_id + ' — ' + pkg.mapel + ' · ' + labelMode)
         : (teacherState.selectedPackageFilter || 'Semua Paket');
     }
 
@@ -440,48 +441,91 @@
 
     container.innerHTML = shownItems
       .map((it) => {
-        const optionBars = it.optionKeys
-          .map((key) => {
-            const d = it.distribution[key];
-            const barCls = d.isKey
-              ? 'is-key'
-              : d.isDominantWrong
-                ? 'is-dominant-wrong'
-                : d.isDead
-                  ? 'is-dead'
-                  : 'is-distractor';
-            const tag = d.isKey
-              ? 'Kunci'
-              : d.isDominantWrong
-                ? 'Dominan!'
-                : d.isDead
-                  ? 'Mati'
-                  : '';
-            return (
-              '<div class="opt-dist-row">' +
-                '<div class="opt-dist-label">' +
-                  '<span class="opt-key-pill ' + barCls + '">' + esc(key) + '</span>' +
-                  (tag ? '<span class="opt-mini-flag ' + barCls + '">' + tag + '</span>' : '') +
-                '</div>' +
-                '<div class="opt-dist-track">' +
-                  '<div class="opt-dist-fill ' + barCls + '" style="width:' + d.pct + '%"></div>' +
-                '</div>' +
-                '<div class="opt-dist-val">' + d.count + ' <span class="muted">(' + d.pct + '%)</span></div>' +
-              '</div>'
-            );
-          })
-          .join('');
+        const tipe = it.tipe_soal || 'pg_sederhana';
+        const typeLabel = global.TKAAnalytics.getQuestionTypeLabel(tipe);
+        let bodyHtml = '';
+        let rangeBadge = '';
 
-        const blankDist = it.distribution.blank;
-        const blankBar = (
-          '<div class="opt-dist-row">' +
-            '<div class="opt-dist-label"><span class="opt-key-pill is-blank">–</span></div>' +
-            '<div class="opt-dist-track">' +
-              '<div class="opt-dist-fill is-blank" style="width:' + blankDist.pct + '%"></div>' +
-            '</div>' +
-            '<div class="opt-dist-val">' + blankDist.count + ' <span class="muted">(' + blankDist.pct + '%)</span></div>' +
-          '</div>'
-        );
+        if (tipe === 'pg_kategori') {
+          rangeBadge = '<span class="level-chip">' + (it.statementAnalysis ? it.statementAnalysis.length : 0) + ' pernyataan</span>';
+          const stmtRows = (it.statementAnalysis || [])
+            .map((st) => {
+              const rowCls = st.correctPct >= 75 ? 'is-good' : st.correctPct >= 40 ? 'is-mid' : 'is-low';
+              const distText = Object.values(st.countsByCode || {})
+                .map((c) => esc(c.code) + ': ' + c.count + ' (' + c.pct + '%)')
+                .join(' · ');
+              return (
+                '<div class="item-stmt-row">' +
+                  '<div class="item-stmt-head">' +
+                    '<div><span class="cat-stmt-num">' + esc(st.label) + '</span> <span>' + global.TKAExamEngine.renderRichContent(st.text) + '</span></div>' +
+                    '<div class="review-badges">' +
+                      '<span class="level-chip">Kunci: <strong>' + esc(st.expectedLabel) + '</strong></span>' +
+                      '<span class="mastery-badge ' + rowCls + '">Tepat ' + st.correctPct + '%</span>' +
+                    '</div>' +
+                  '</div>' +
+                  '<div class="indikator-bar-track">' +
+                    '<div class="indikator-bar-fill ' + rowCls + '" style="width:' + st.correctPct + '%"></div>' +
+                  '</div>' +
+                  '<div class="indikator-sub">' + distText + (st.blankCount > 0 ? ' · Kosong: ' + st.blankCount + ' (' + st.blankPct + '%)' : '') + '</div>' +
+                '</div>'
+              );
+            })
+            .join('');
+          bodyHtml = '<div class="item-stmt-list">' + stmtRows + '</div>';
+        } else {
+          const optKeys = it.optionKeys || [];
+          if (optKeys.length > 0) {
+            rangeBadge = '<span class="level-chip">Opsi: A–' + esc(optKeys[optKeys.length - 1]) + '</span>';
+          }
+          const subLabel = tipe === 'pg_kompleks'
+            ? '<div class="item-subtype-note">Frekuensi tiap opsi dipilih oleh siswa (satu siswa dapat memilih lebih dari satu opsi).</div>'
+            : '';
+
+          const optionBars = optKeys
+            .map((key) => {
+              const d = it.distribution[key];
+              const barCls = d.isKey
+                ? 'is-key'
+                : d.isDominantWrong
+                  ? 'is-dominant-wrong'
+                  : d.isDead
+                    ? 'is-dead'
+                    : 'is-distractor';
+              const tag = d.isKey
+                ? 'Kunci'
+                : d.isDominantWrong
+                  ? (tipe === 'pg_kompleks' ? 'Tinggi!' : 'Dominan!')
+                  : d.isDead
+                    ? 'Mati'
+                    : '';
+              return (
+                '<div class="opt-dist-row">' +
+                  '<div class="opt-dist-label">' +
+                    '<span class="opt-key-pill ' + barCls + '">' + esc(key) + '</span>' +
+                    (tag ? '<span class="opt-mini-flag ' + barCls + '">' + tag + '</span>' : '') +
+                  '</div>' +
+                  '<div class="opt-dist-track">' +
+                    '<div class="opt-dist-fill ' + barCls + '" style="width:' + d.pct + '%"></div>' +
+                  '</div>' +
+                  '<div class="opt-dist-val">' + d.count + ' <span class="muted">(' + d.pct + '%)</span></div>' +
+                '</div>'
+              );
+            })
+            .join('');
+
+          const blankDist = it.distribution.blank || { count: 0, pct: 0 };
+          const blankBar = (
+            '<div class="opt-dist-row">' +
+              '<div class="opt-dist-label"><span class="opt-key-pill is-blank">–</span></div>' +
+              '<div class="opt-dist-track">' +
+                '<div class="opt-dist-fill is-blank" style="width:' + blankDist.pct + '%"></div>' +
+              '</div>' +
+              '<div class="opt-dist-val">' + blankDist.count + ' <span class="muted">(' + blankDist.pct + '%)</span></div>' +
+            '</div>'
+          );
+
+          bodyHtml = subLabel + '<div class="opt-dist-grid">' + optionBars + blankBar + '</div>';
+        }
 
         const revisionBlock = it.needsRevision
           ? '<div class="revision-box"><strong>Prioritas Revisi:</strong> ' +
@@ -489,28 +533,31 @@
             '</div>'
           : '';
 
+        const pLabel = 'p = ' + it.pValue.toFixed(2) + ' · ' + it.difficultyLabel;
+
         return (
           '<article class="item-card' + (it.needsRevision ? ' is-flagged' : '') + '">' +
             '<div class="item-card-head">' +
               '<div class="review-badges">' +
                 '<span class="review-num">No. ' + it.nomor + '</span>' +
+                '<span class="type-chip type-' + tipe + '">' + esc(typeLabel) + '</span>' +
                 '<span class="level-chip">' + esc(it.id) + '</span>' +
                 '<span class="badge-ind">' + esc(it.indikator_id) + '</span>' +
                 '<span class="level-chip">' + esc(it.level) + '</span>' +
-                '<span class="level-chip">Kunci: <strong>' + esc(it.kunci || '-') + '</strong></span>' +
-                '<span class="level-chip">Opsi: A–' + esc(it.optionKeys[it.optionKeys.length - 1]) + '</span>' +
+                '<span class="level-chip">Kunci: <strong>' + esc(it.kunciDisplay || it.kunci || '-') + '</strong></span>' +
+                rangeBadge +
               '</div>' +
               '<div class="review-badges">' +
-                '<span class="mastery-badge ' + it.difficultyClass + '">p = ' + it.pValue.toFixed(2) + ' · ' + it.difficultyLabel + '</span>' +
+                '<span class="mastery-badge ' + it.difficultyClass + '">' + pLabel + '</span>' +
                 (it.needsRevision ? '<span class="revision-pill">Prioritas Revisi</span>' : '') +
               '</div>' +
             '</div>' +
-            (it.pertanyaan ? '<p class="item-question-snippet">' + esc(it.pertanyaan) + '</p>' : '') +
-            '<div class="opt-dist-grid">' + optionBars + blankBar + '</div>' +
+            (it.pertanyaan ? '<p class="item-question-snippet">' + global.TKAExamEngine.renderRichContent(it.pertanyaan) + '</p>' : '') +
+            bodyHtml +
             '<div class="item-card-meta">' +
-              'Benar: <strong class="text-success">' + it.correctCount + '</strong> · ' +
-              'Salah: <strong class="text-danger">' + it.wrongCount + '</strong> · ' +
-              'Kosong: <strong>' + it.blankCount + '</strong> · ' +
+              'Benar (1): <strong class="text-success">' + it.correctCount + '</strong> · ' +
+              'Salah (0): <strong class="text-danger">' + it.wrongCount + '</strong> · ' +
+              'Kosong (0): <strong>' + it.blankCount + '</strong> · ' +
               'Ragu-ragu: <strong class="text-warning">' + it.doubtfulCount + ' (' + it.doubtPct + '%)</strong>' +
             '</div>' +
             revisionBlock +

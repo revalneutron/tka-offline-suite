@@ -1,18 +1,19 @@
-const CACHE_NAME = 'tka-offline-suite-v3.5';
+const CACHE_NAME = 'tka-offline-suite-v5.2';
 
 const PRECACHE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './assets/css/style.css?v=3.5',
-  './assets/js/db.js?v=3.5',
-  './assets/js/analytics.js?v=3.5',
-  './data/generator_seed.js?v=3.5',
-  './assets/js/exam-engine.js?v=3.5',
-  './assets/js/app.js?v=3.5',
+  './assets/css/style.css?v=5.2',
+  './assets/js/db.js?v=5.2',
+  './assets/js/analytics.js?v=5.2',
+  './data/generator_seed.js?v=5.2',
+  './assets/js/exam-engine.js?v=5.2',
+  './assets/js/app.js?v=5.2',
   './assets/icons/icon.svg',
   './data/sample_paket_mtk_01.json',
-  './data/sample_paket_bind_01.json'
+  './data/sample_paket_bind_01.json',
+  './data/sample_paket_variasi_01.json'
 ];
 
 self.addEventListener('install', (event) => {

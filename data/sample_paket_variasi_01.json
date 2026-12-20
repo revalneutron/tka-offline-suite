@@ -1,0 +1,159 @@
+{
+    "package_id":  "VAR-TKA-01",
+    "mapel":  "Matematika",
+    "paket":  "Paket 1 - CBT 3 Variasi",
+    "jenjang":  "SMA/SMK",
+    "versi":  "2.0.0",
+    "durasi_menit":  30,
+    "kode_akses":  "",
+    "mode_skor_kompleks":  "dikotomi",
+    "deskripsi":  "Paket contoh hasil konversi tools/template_paket_tka.xlsx yang menampilkan antarmuka CBT split-pane, stimulus + diagram zoom, rumus LaTeX, dan 3 tipe soal dengan penskoran dikotomi murni (1 atau 0).",
+    "kisi_kisi":  [
+                      {
+                          "id":  "IND-01",
+                          "topik":  "Geometri \u0026 Aljabar Dasar",
+                          "indikator":  "Menghitung panjang sisi segitiga siku-siku dengan teorema Pythagoras dan menyelesaikan persamaan linear.",
+                          "level":  "L1–L2",
+                          "jumlah_soal":  2
+                      },
+                      {
+                          "id":  "IND-02",
+                          "topik":  "Analisis Multi-Opsi (MCMA)",
+                          "indikator":  "Mengidentifikasi seluruh nilai eksponen/grafik yang memenuhi kondisi lebih dari satu pilihan benar.",
+                          "level":  "L2–L3",
+                          "jumlah_soal":  2
+                      },
+                      {
+                          "id":  "IND-03",
+                          "topik":  "Evaluasi Pernyataan (Kategori)",
+                          "indikator":  "Menentukan kebenaran/kesesuaian setiap pernyataan dalam format Benar|Salah dan Sesuai|Tidak Sesuai.",
+                          "level":  "L2–L3",
+                          "jumlah_soal":  2
+                      }
+                  ],
+    "questions":  [
+                      {
+                          "id":  "V01",
+                          "nomor":  1,
+                          "indikator_id":  "IND-01",
+                          "level":  "L1",
+                          "tipe_soal":  "pg_sederhana",
+                          "pertanyaan":  "Berdasarkan stimulus dan gambar tersebut, panjang sisi miring $AC$ adalah …",
+                          "opsi":  {
+                                       "A":  "9 cm",
+                                       "B":  "10 cm",
+                                       "C":  "12 cm",
+                                       "D":  "14 cm",
+                                       "E":  "15 cm"
+                                   },
+                          "pembahasan":  "Gunakan teorema Pythagoras: $AC = \\sqrt{8^{2} + 6^{2}} = \\sqrt{64 + 36} = \\sqrt{100} = 10$ cm.",
+                          "stimulus":  "Perhatikan segitiga siku-siku $ABC$ yang siku-siku di titik $B$ pada gambar di bawah ini. Panjang alas $AB = 8$ cm dan tinggi $BC = 6$ cm.",
+                          "gambar":  "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMjIwIj48cmVjdCB3aWR0aD0iMzYwIiBoZWlnaHQ9IjIyMCIgcng9IjE0IiBmaWxsPSIjRjhGQUZDIiBzdHJva2U9IiNDQkQ1RTEiIHN0cm9rZS13aWR0aD0iMiIvPjxwb2x5Z29uIHBvaW50cz0iNzAsMTc1IDI5MCwxNzUgNzAsNTAiIGZpbGw9IiNEQkVBRkUiIHN0cm9rZT0iIzFFNDBBRiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iNzAiIHk9IjE1NSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMxRTQwQUYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE4MCIgeT0iMTk4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwRjE3MkEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFCID0gOCBjbTwvdGV4dD48dGV4dCB4PSIzOCIgeT0iMTE4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwRjE3MkEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIHRyYW5zZm9ybT0icm90YXRlKC05MCAzOCAxMTgpIj5CQyA9IDYgY208L3RleHQ+PHRleHQgeD0iMjAwIiB5PSIxMDIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0RDMjYyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QUMgPSA/PC90ZXh0PjxjaXJjbGUgY3g9IjcwIiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMUU0MEFGIi8+PGNpcmNsZSBjeD0iMjkwIiBjeT0iMTc1IiByPSI0IiBmaWxsPSIjMUU0MEFGIi8+PGNpcmNsZSBjeD0iNzAiIGN5PSI1MCIgcj0iNCIgZmlsbD0iIzFFNDBBRiIvPjx0ZXh0IHg9IjU4IiB5PSIxOTMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFFNDBBRiI+QjwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjE4MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMUU0MEFGIj5BPC90ZXh0Pjx0ZXh0IHg9IjU2IiB5PSI0NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMUU0MEFGIj5DPC90ZXh0Pjwvc3ZnPg==",
+                          "kunci":  "B"
+                      },
+                      {
+                          "id":  "V02",
+                          "nomor":  2,
+                          "indikator_id":  "IND-01",
+                          "level":  "L1",
+                          "tipe_soal":  "pg_sederhana",
+                          "pertanyaan":  "Jika $2x + 5 = 17$, maka nilai $x$ adalah … (soal tanpa stimulus untuk menguji panel penuh \u0026 default pg_sederhana)",
+                          "opsi":  {
+                                       "A":  "5",
+                                       "B":  "6",
+                                       "C":  "7",
+                                       "D":  "8",
+                                       "E":  "9"
+                                   },
+                          "pembahasan":  "$2x = 17 - 5 = 12 \\Rightarrow x = 6$. Kolom tipe_soal kosong otomatis dianggap pg_sederhana.",
+                          "kunci":  "B"
+                      },
+                      {
+                          "id":  "V03",
+                          "nomor":  3,
+                          "indikator_id":  "IND-02",
+                          "level":  "L2",
+                          "tipe_soal":  "pg_kompleks",
+                          "pertanyaan":  "Manakah di antara pernyataan berikut yang bernilai BENAR?",
+                          "opsi":  {
+                                       "A":  "$\\frac{2^{5}}{2^{2}} = 8$",
+                                       "B":  "$\\sqrt{49} = 6$",
+                                       "C":  "$3^{2} \\times 3^{1} = 27$",
+                                       "D":  "$\\frac{1}{2} + \\frac{1}{4} = \\frac{1}{6}$",
+                                       "E":  "$2^{4} = 12$"
+                                   },
+                          "pembahasan":  "Pernyataan benar adalah $\\frac{2^{5}}{2^{2}} = 2^{3} = 8$ (A) dan $3^{2} \\times 3^{1} = 3^{3} = 27$ (C).",
+                          "stimulus":  "Diketahui aturan pangkat dan akar bilangan real berikut:$$a^{m} \\times a^{n} = a^{m+n}, \\quad \\sqrt{a^{2}} = |a|$$ Gunakan sifat tersebut untuk memeriksa setiap pernyataan di sebelah kanan.",
+                          "kunci":  [
+                                        "A",
+                                        "C"
+                                    ]
+                      },
+                      {
+                          "id":  "V04",
+                          "nomor":  4,
+                          "indikator_id":  "IND-02",
+                          "level":  "L2",
+                          "tipe_soal":  "pg_kompleks",
+                          "pertanyaan":  "Pilihlah pernyataan yang benar berdasarkan diagram batang di samping!",
+                          "opsi":  {
+                                       "A":  "Jumlah pengunjung tahun 2023 adalah 80 siswa.",
+                                       "B":  "Kenaikan tertinggi terjadi dari 2022 ke 2023 (+35 siswa).",
+                                       "C":  "Pengunjung tahun 2024 lebih tinggi dari tahun 2023.",
+                                       "D":  "Jumlah pengunjung tahun 2025 adalah 90 siswa.",
+                                       "E":  "Total pengunjung tahun 2022 dan 2024 adalah 100 siswa."
+                                   },
+                          "pembahasan":  "Sesuai diagram: 2023 = 80 (A), kenaikan 2022→2023 = 35 terbesar (B), dan 2025 = 90 (D).",
+                          "stimulus":  "Data pengunjung perpustakaan digital sekolah selama tahun 2022–2025 disajikan pada diagram batang berikut: [img:data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMTYwIj48cmVjdCB3aWR0aD0iMzQwIiBoZWlnaHQ9IjE2MCIgcng9IjEyIiBmaWxsPSIjRjhGQUZDIiBzdHJva2U9IiNDQkQ1RTEiIHN0cm9rZS13aWR0aD0iMiIvPjxyZWN0IHg9IjQ1IiB5PSI3NSIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjU1IiByeD0iNCIgZmlsbD0iIzNCODJGNiIvPjxyZWN0IHg9IjExNSIgeT0iNDAiIHdpZHRoPSI0NCIgaGVpZ2h0PSI5MCIgcng9IjQiIGZpbGw9IiMxMEI5ODEiLz48cmVjdCB4PSIxODUiIHk9IjU1IiB3aWR0aD0iNDQiIGhlaWdodD0iNzUiIHJ4PSI0IiBmaWxsPSIjRjU5RTBCIi8+PHJlY3QgeD0iMjU1IiB5PSIzMCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjEwMCIgcng9IjQiIGZpbGw9IiMxRTQwQUYiLz48dGV4dCB4PSI2NyIgeT0iMTQ2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjIwMjI8L3RleHQ+PHRleHQgeD0iMTM3IiB5PSIxNDYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzMzNDE1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjAyMzwvdGV4dD48dGV4dCB4PSIyMDciIHk9IjE0NiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMzM0MTU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yMDI0PC90ZXh0Pjx0ZXh0IHg9IjI3NyIgeT0iMTQ2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMzMzQxNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjIwMjU8L3RleHQ+PHRleHQgeD0iNjciIHk9IjY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxRTI5M0IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ1PC90ZXh0Pjx0ZXh0IHg9IjEzNyIgeT0iMzMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFFMjkzQiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODA8L3RleHQ+PHRleHQgeD0iMjA3IiB5PSI0OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjMUUyOTNCIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj42NTwvdGV4dD48dGV4dCB4PSIyNzciIHk9IjIzIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMxRTI5M0IiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjkwPC90ZXh0Pjwvc3ZnPg==] Amati tren kenaikan dan penurunan antar tahun dengan teliti.",
+                          "kunci":  [
+                                        "A",
+                                        "B",
+                                        "D"
+                                    ]
+                      },
+                      {
+                          "id":  "V05",
+                          "nomor":  5,
+                          "indikator_id":  "IND-03",
+                          "level":  "L2",
+                          "tipe_soal":  "pg_kategori",
+                          "pertanyaan":  "Perhatikan setiap pernyataan bilangan berikut:",
+                          "opsi":  {
+                                       "A":  "Hasil kali dua bilangan negatif $(-a) \\times (-b)$ selalu positif untuk $a,b \u003e 0$.",
+                                       "B":  "Bilangan $0$ termasuk ke dalam himpunan bilangan prima.",
+                                       "C":  "Nilai dari $\\sqrt{144}$ adalah $12$."
+                                   },
+                          "pembahasan":  "P1 Benar ($-\\times- = +$). P2 Salah (prima mulai dari 2). P3 Benar ($12^{2} = 144$).",
+                          "stimulus":  "Siswa kelas XII diminta mengevaluasi beberapa sifat bilangan prima, akar kuadrat, dan bilangan negatif dalam latihan persiapan TKA Matematika.",
+                          "label_kategori":  "Benar|Salah",
+                          "kunci":  [
+                                        "B",
+                                        "S",
+                                        "B"
+                                    ]
+                      },
+                      {
+                          "id":  "V06",
+                          "nomor":  6,
+                          "indikator_id":  "IND-03",
+                          "level":  "L3",
+                          "tipe_soal":  "pg_kategori",
+                          "pertanyaan":  "Nilailah kesesuaian tindakan siswa berikut terhadap pedoman sekolah:",
+                          "opsi":  {
+                                       "A":  "Memeriksa tanggal terbit dan penulis berita sebelum membagikannya ke grup kelas.",
+                                       "B":  "Membagikan tangkapan layar nilai ujian teman tanpa izin ke media sosial.",
+                                       "C":  "Mencantumkan tautan artikel resmi pada daftar pustaka tugas makalah.",
+                                       "D":  "Memakai kata sandi yang sama untuk akun email, media sosial, dan bank."
+                                   },
+                          "pembahasan":  "P1 Sesuai. P2 Tidak Sesuai (melanggar privasi). P3 Sesuai (sitasi). P4 Tidak Sesuai (risiko keamanan akun).",
+                          "stimulus":  "Sekolah menetapkan pedoman literasi digital bagi seluruh peserta didik: (1) verifikasi sumber informasi sebelum membagikan; (2) jaga privasi data pribadi teman; (3) cantumkan sitasi sumber artikel; (4) gunakan kata sandi unik pada setiap akun penting.",
+                          "label_kategori":  "Sesuai|Tidak Sesuai",
+                          "kunci":  [
+                                        "S",
+                                        "T",
+                                        "S",
+                                        "T"
+                                    ]
+                      }
+                  ]
+}

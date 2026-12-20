@@ -9,7 +9,7 @@
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/svg+xml" href="./assets/icons/icon.svg">
   <link rel="apple-touch-icon" href="./assets/icons/icon.svg">
-  <link rel="stylesheet" href="./assets/css/style.css?v=3.5">
+  <link rel="stylesheet" href="./assets/css/style.css?v=5.2">
 </head>
 <body>
   <header class="app-header">
@@ -175,99 +175,137 @@
       </section>
     </section>
 
-    <!-- VIEW 2: EXAM WORKSPACE -->
+    <!-- VIEW 2: EXAM WORKSPACE (CBT SPLIT-PANE) -->
     <section id="view-exam" class="view hidden">
-      <div class="exam-topbar card">
-        <div class="exam-identity">
-          <div class="exam-title-row">
-            <span class="badge-mapel" id="exam-mapel">Matematika</span>
-            <span class="exam-paket-name" id="exam-paket">Paket 01</span>
+      <div class="cbt-topbar card">
+        <div class="cbt-topbar-left">
+          <div class="cbt-qnum-row">
+            <h2 class="cbt-soal-nomor" id="q-number-label">Soal nomor 1</h2>
+            <span class="type-chip type-pg_sederhana" id="q-type-badge">PG Sederhana</span>
           </div>
-          <div class="exam-student-meta">
+          <div class="cbt-font-row" role="group" aria-label="Pengatur ukuran font soal">
+            <span class="cbt-font-label">Ukuran font soal:</span>
+            <button type="button" class="font-size-btn" data-font-size="sm" title="Kecil" aria-pressed="false">A</button>
+            <button type="button" class="font-size-btn is-active" data-font-size="md" title="Sedang" aria-pressed="true">A</button>
+            <button type="button" class="font-size-btn" data-font-size="lg" title="Besar" aria-pressed="false">A</button>
+          </div>
+        </div>
+
+        <div class="cbt-topbar-right">
+          <div class="cbt-pill-row">
+            <button type="button" id="btn-info-soal" class="cbt-pill cbt-pill-blue">
+              INFORMASI SOAL
+            </button>
+            <div class="cbt-pill cbt-pill-timer" id="timer-box" aria-live="polite" title="Sisa waktu ujian">
+              Sisa Waktu : <strong id="exam-timer">01:15:00</strong>
+            </div>
+            <button type="button" id="btn-daftar-soal" class="cbt-pill cbt-pill-blue">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="3" y="3" width="5" height="5" rx="1"></rect>
+                <rect x="10" y="3" width="5" height="5" rx="1"></rect>
+                <rect x="17" y="3" width="4" height="5" rx="1"></rect>
+                <rect x="3" y="10" width="5" height="5" rx="1"></rect>
+                <rect x="10" y="10" width="5" height="5" rx="1"></rect>
+                <rect x="17" y="10" width="4" height="5" rx="1"></rect>
+                <rect x="3" y="17" width="5" height="4" rx="1"></rect>
+                <rect x="10" y="17" width="5" height="4" rx="1"></rect>
+                <rect x="17" y="17" width="4" height="4" rx="1"></rect>
+              </svg>
+              <span>Daftar Soal</span>
+            </button>
+          </div>
+          <div class="cbt-submeta-row">
+            <span id="exam-mapel-paket" class="cbt-mapel-paket">Matematika (Paket 1)</span>
+            <span class="meta-dot">•</span>
             <span id="exam-student-info">-</span>
             <span class="meta-dot">•</span>
             <span id="autosave-status" class="autosave-status"><span class="save-dot"></span> Menunggu simpan…</span>
           </div>
         </div>
-
-        <div class="exam-controls">
-          <div class="timer-box" id="timer-box" aria-live="polite" title="Sisa waktu ujian">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"></circle>
-              <path d="M12 7v5l3 2"></path>
-            </svg>
-            <span id="exam-timer">75:00</span>
-          </div>
-          <button type="button" id="btn-finish-top" class="btn btn-success btn-sm">Selesai &amp; Kumpulkan</button>
-        </div>
       </div>
 
       <div class="exam-progress-strip">
         <div class="progress-info">
-          <span id="exam-progress-text">0/30 terjawab</span>
-          <button type="button" id="btn-mobile-nav" class="btn btn-outline btn-sm mobile-only">
-            Daftar Soal (<span id="mobile-nav-count">0/30</span>)
-          </button>
+          <span id="exam-progress-text">0/30 lengkap</span>
+          <span class="cbt-meta-badges">
+            <span class="badge-ind" id="q-indikator-badge">IND-01</span>
+            <span class="level-chip" id="q-level-badge">L1</span>
+          </span>
         </div>
         <div class="progress-track">
           <div class="progress-fill" id="exam-progress-bar" style="width: 0%;"></div>
         </div>
       </div>
 
-      <div class="exam-layout">
-        <!-- Area Soal -->
-        <div class="question-column">
-          <article class="card question-card">
-            <div class="question-head">
-              <div class="question-meta">
-                <span class="q-number" id="q-number-label">Soal 1 dari 30</span>
-                <span class="badge-ind" id="q-indikator-badge">IND-01</span>
-                <span class="level-chip" id="q-level-badge">L1</span>
-              </div>
-            </div>
-
-            <div class="question-body">
-              <p class="question-text" id="q-text">Memuat soal…</p>
-              <div class="options-list" id="q-options" role="group" aria-label="Pilihan jawaban"></div>
-            </div>
-
-            <div class="question-footer">
-              <button type="button" id="btn-prev" class="btn btn-outline">
-                ← Sebelumnya
-              </button>
-
-              <button type="button" id="btn-doubt" class="btn btn-doubt" aria-pressed="false">
-                <span class="doubt-dot" aria-hidden="true"></span>
-                Ragu-ragu
-              </button>
-
-              <button type="button" id="btn-next" class="btn btn-primary">
-                Selanjutnya →
-              </button>
-
-              <button type="button" id="btn-finish-inline" class="btn btn-success hidden">
-                Kumpulkan Ujian ✓
-              </button>
-            </div>
-          </article>
-
-          <p class="shortcut-hint desktop-only">
-            Pintasan keyboard: <kbd>A</kbd>–<kbd>E</kbd> pilih jawaban · <kbd>R</kbd> tandai ragu-ragu · <kbd>←</kbd> / <kbd>→</kbd> pindah soal.
-          </p>
+      <!-- Area Soal Split-Pane Responsif -->
+      <article id="cbt-split-card" class="card cbt-split-card">
+        <div id="cbt-pane-stimulus" class="cbt-pane cbt-pane-stimulus">
+          <div class="cbt-pane-label">Stimulus / Bacaan</div>
+          <div id="q-stimulus-text" class="cbt-stimulus-text"></div>
+          <div id="q-image-wrap" class="q-image-wrap hidden">
+            <img id="q-image" class="q-image" src="" alt="Gambar soal">
+            <span class="q-image-hint">Klik gambar untuk memperbesar</span>
+          </div>
         </div>
 
-        <!-- Sidebar Navigasi Nomor Soal -->
-        <div id="sidebar-backdrop" class="sidebar-backdrop hidden"></div>
-        <aside id="exam-sidebar" class="card exam-sidebar" aria-label="Navigasi nomor soal">
+        <div id="cbt-pane-question" class="cbt-pane cbt-pane-question">
+          <div class="cbt-question-text" id="q-text">Memuat soal…</div>
+          <div id="q-type-instruction" class="q-type-instruction hidden"></div>
+          <div class="options-list" id="q-options" role="group" aria-label="Pilihan jawaban"></div>
+        </div>
+      </article>
+
+      <!-- Footer 3 Tombol Pil -->
+      <div class="cbt-footer-bar">
+        <button type="button" id="btn-prev" class="cbt-foot-btn cbt-foot-prev">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <path d="M12 19l-7-7 7-7"></path>
+          </svg>
+          <span>Soal sebelumnya</span>
+        </button>
+
+        <button type="button" id="btn-doubt" class="cbt-foot-btn cbt-foot-doubt" aria-pressed="false">
+          <span class="doubt-checkbox" aria-hidden="true"></span>
+          <span>Ragu-ragu</span>
+        </button>
+
+        <button type="button" id="btn-next" class="cbt-foot-btn cbt-foot-next">
+          <span>Soal berikutnya</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="M12 5l7 7-7 7"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="btn-finish-inline" class="cbt-foot-btn cbt-foot-finish hidden">
+          <span>Selesai Ujian</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <p class="shortcut-hint desktop-only">
+        Pintasan keyboard: <kbd>A</kbd>–<kbd>E</kbd> pilih jawaban · <kbd>R</kbd> tandai ragu-ragu · <kbd>←</kbd> / <kbd>→</kbd> pindah soal.
+      </p>
+
+      <!-- Modal / Drawer Daftar Soal (Desktop & Mobile) -->
+      <div id="sidebar-backdrop" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="daftar-soal-title">
+        <aside id="exam-sidebar" class="card daftar-soal-modal" aria-label="Daftar nomor soal">
           <div class="sidebar-head">
-            <h3>Navigasi Soal</h3>
-            <button type="button" id="btn-close-sidebar" class="btn btn-ghost btn-sm mobile-only" aria-label="Tutup daftar soal">Tutup ✕</button>
+            <h3 id="daftar-soal-title">Daftar Soal</h3>
+            <button type="button" id="btn-close-sidebar" class="btn btn-outline btn-sm" aria-label="Tutup daftar soal">Tutup ✕</button>
           </div>
 
-          <div class="nav-stats">
+          <div class="nav-stats nav-stats-4">
             <div class="nav-stat">
               <span class="stat-val is-answered" id="stat-answered">0</span>
-              <span class="stat-lbl">Terjawab</span>
+              <span class="stat-lbl">Lengkap</span>
+            </div>
+            <div class="nav-stat">
+              <span class="stat-val is-partial" id="stat-partial">0</span>
+              <span class="stat-lbl">Sebagian</span>
             </div>
             <div class="nav-stat">
               <span class="stat-val is-doubtful" id="stat-doubtful">0</span>
@@ -282,14 +320,15 @@
           <div id="question-nav-grid" class="nav-grid"></div>
 
           <div class="nav-legend">
-            <span><i class="legend-box is-answered"></i> Terjawab</span>
+            <span><i class="legend-box is-answered"></i> Lengkap</span>
+            <span><i class="legend-box is-partial"></i> Sebagian</span>
             <span><i class="legend-box is-doubtful"></i> Ragu-ragu</span>
             <span><i class="legend-box is-empty"></i> Belum</span>
             <span><i class="legend-box is-current"></i> Aktif</span>
           </div>
 
           <button type="button" id="btn-finish-sidebar" class="btn btn-success btn-block">
-            Selesai &amp; Kumpulkan
+            Selesai &amp; Kumpulkan Ujian
           </button>
         </aside>
       </div>
@@ -697,10 +736,14 @@
       <h3 id="modal-title">Konfirmasi Pengumpulan Ujian</h3>
       <p class="muted">Setelah dikumpulkan, jawaban tidak dapat diubah lagi dan skor akan langsung dihitung.</p>
 
-      <div class="modal-stats">
+      <div class="modal-stats modal-stats-4">
         <div class="modal-stat">
           <strong class="text-success" id="modal-answered">0</strong>
-          <span>Terjawab</span>
+          <span>Lengkap</span>
+        </div>
+        <div class="modal-stat">
+          <strong class="text-primary" id="modal-partial">0</strong>
+          <span>Sebagian</span>
         </div>
         <div class="modal-stat">
           <strong class="text-warning" id="modal-doubtful">0</strong>
@@ -721,13 +764,39 @@
     </div>
   </div>
 
+  <!-- Modal Informasi Soal -->
+  <div id="info-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="modal-card info-modal-card">
+      <div class="sidebar-head">
+        <h3 id="info-modal-title">Informasi Paket &amp; Petunjuk Ujian</h3>
+        <button type="button" id="btn-close-info" class="btn btn-outline btn-sm">Tutup ✕</button>
+      </div>
+      <div id="info-modal-body" class="info-modal-body"></div>
+      <div class="info-rules-box">
+        <h4>Aturan Penskoran (Dikotomi Murni 1 / 0)</h4>
+        <ul>
+          <li><strong>PG Sederhana:</strong> Pilih 1 jawaban paling tepat. Skor <strong>1</strong> jika benar, <strong>0</strong> jika salah/kosong.</li>
+          <li><strong>PG Kompleks (MCMA):</strong> Pilih semua jawaban yang benar (bisa lebih dari satu). Skor <strong>1</strong> hanya jika seluruh pilihan tepat sama persis dengan kunci; selain itu <strong>0</strong>.</li>
+          <li><strong>PG Kategori:</strong> Tentukan kategori untuk setiap pernyataan. Skor <strong>1</strong> hanya jika seluruh baris terisi dan tepat; selain itu <strong>0</strong>.</li>
+          <li>Jawaban tersimpan otomatis tiap 5 detik ke penyimpanan lokal perangkat.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Zoom Gambar Soal -->
+  <div id="image-zoom-modal" class="modal-overlay zoom-overlay hidden" role="dialog" aria-modal="true" aria-label="Perbesar gambar soal">
+    <button type="button" id="btn-close-zoom" class="btn btn-outline zoom-close-btn" aria-label="Tutup gambar">Tutup ✕</button>
+    <img id="image-zoom-target" class="zoom-image" src="" alt="Gambar soal diperbesar">
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./assets/js/db.js?v=3.5"></script>
-  <script src="./assets/js/analytics.js?v=3.5"></script>
-  <script src="./data/generator_seed.js?v=3.5"></script>
-  <script src="./assets/js/exam-engine.js?v=3.5"></script>
-  <script src="./assets/js/app.js?v=3.5"></script>
+  <script src="./assets/js/db.js?v=5.2"></script>
+  <script src="./assets/js/analytics.js?v=5.2"></script>
+  <script src="./data/generator_seed.js?v=5.2"></script>
+  <script src="./assets/js/exam-engine.js?v=5.2"></script>
+  <script src="./assets/js/app.js?v=5.2"></script>
 </body>
 </html>
